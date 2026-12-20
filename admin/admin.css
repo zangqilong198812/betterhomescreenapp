@@ -1,0 +1,11 @@
+body{max-width:780px}main{margin:8vh auto}section:not(.hero){padding:0}
+input,select{font:inherit;padding:12px;border:1px solid #ccc;border-radius:14px;background:white}
+input{display:block;width:100%;margin:10px 0 24px}
+select{padding:8px 12px}
+nav,article div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+article{margin:18px 0;background:white;border-radius:18px;padding:20px;overflow-wrap:anywhere}
+article p{white-space:pre-wrap;margin:8px 0 16px}
+small{color:#666}
+article button{color:#a43516;white-space:nowrap}
+form{max-width:400px}
+[hidden]{display:none!important}

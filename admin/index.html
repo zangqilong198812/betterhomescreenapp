@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Minimalist · 反馈收件箱</title>
+<link rel="stylesheet" href="../home.css"><link rel="stylesheet" href="admin.css">
+<script src="admin.js" defer></script></head><body>
+<header><a href="/" class="brand">Minimalist</a><button hidden id="out">退出登录</button></header>
+<main><h2>反馈收件箱</h2>
+<form><label>管理员密钥<input type="password" autocomplete="current-password" required></label>
+<button class="cta">登录</button></form>
+<section hidden><nav><select aria-label="处理状态"><option value="all">全部反馈</option><option value="open">待处理</option><option value="done">已处理</option></select><button id="refresh">刷新</button></nav>
+<div id="items"></div><button id="more" hidden>加载更多 ↓</button></section>
+<p role="status"></p></main></body></html>

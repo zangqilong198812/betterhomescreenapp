@@ -1,237 +1,81 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>minimalist | Minimal Desktop</title>
-    <meta
-      name="description"
-      content="minimalist is a minimal desktop app offering themed icons, widgets, and wallpapers to restore clarity and focus."
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body data-page="home">
-    <header>
-      <div class="container nav">
-        <div class="logo">minimalist</div>
-        <nav class="nav-links">
-          <a href="#features" data-i18n="nav.features">Features</a>
-          <a href="#vision" data-i18n="nav.vision">Vision</a>
-          <a href="#get-started" data-i18n="nav.getStarted">Get Started</a>
-          <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
-          <a href="terms.html" data-i18n="nav.terms">Terms</a>
-        </nav>
-        <div class="language-switch">
-          <button class="language-option" data-lang="en" type="button">EN</button>
-          <button class="language-option" data-lang="zh" type="button">中文</button>
-          <button class="language-option" data-lang="ja" type="button">日本語</button>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="container">
-          <h1 data-i18n="hero.title">Minimal Desktop, Maximum Focus</h1>
-          <p data-i18n="hero.subtitle">
-            minimalist delivers cohesive icons, widgets, and wallpapers that remove noise and keep only what matters.
-          </p>
-          <div class="hero-actions">
-            <a
-              class="button"
-              href="https://apps.apple.com/app/id6757589367"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-i18n="hero.primaryCta"
-            >Get the App</a>
-            <a class="button secondary" href="#features" data-i18n="hero.secondaryCta"
-              >Explore Features</a>
-          </div>
-          <div class="hero-preview">
-            <img
-              src="https://p.ipic.vip/ygip3f.jpg"
-              alt="Screenshot of minimalist desktop setup after applying the theme."
-              loading="lazy"
-            />
-          </div>
-        </div>
-      </section>
-
-      <section id="features" class="section">
-        <div class="container">
-          <h2 data-i18n="section.features.title">Core Features</h2>
-          <p data-i18n="section.features.subtitle">
-            Designed for clarity and efficiency, so your desktop stays calm and intentional.
-          </p>
-          <div class="features">
-            <div class="card">
-              <h3 data-i18n="feature.icons.title">Themed Icons</h3>
-              <p data-i18n="feature.icons.body">
-                Consistent icon packs that unify every app into one visual language.
-              </p>
-            </div>
-            <div class="card">
-              <h3 data-i18n="feature.widgets.title">Themed Widgets</h3>
-              <p data-i18n="feature.widgets.body">
-                Widgets that match your theme for clean, readable information.
-              </p>
-            </div>
-            <div class="card">
-              <h3 data-i18n="feature.wallpapers.title">Themed Wallpapers</h3>
-              <p data-i18n="feature.wallpapers.body">
-                Curated wallpapers that align with icons and widgets for cohesion.
-              </p>
-            </div>
-            <div class="card">
-              <h3 data-i18n="feature.refresh.title">Desktop Refresh</h3>
-              <p data-i18n="feature.refresh.body">
-                Reshape your layout with minimal structure and fewer distractions.
-              </p>
-            </div>
-            <div class="card">
-              <h3 data-i18n="feature.flow.title">Less Feed, More Flow</h3>
-              <p data-i18n="feature.flow.body">
-                Step away from noisy streams and return to focused work.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="vision" class="section">
-        <div class="container">
-          <h2 data-i18n="section.vision.title">Our Vision</h2>
-          <p data-i18n="section.vision.body">
-            We believe your desktop should feel quiet, balanced, and purpose-built
-            every time you unlock the screen.
-          </p>
-        </div>
-      </section>
-
-      <section id="get-started" class="section">
-        <div class="container">
-          <h2 data-i18n="section.tutorials.title">Get Started</h2>
-          <p data-i18n="section.tutorials.subtitle">
-            Choose a tutorial to learn how to customize your minimalist setup.
-          </p>
-          <div class="tutorial-list">
-            <a
-              class="tutorial-item"
-              href="customicon_en.html"
-              data-lang="en"
-            >
-              ✨ Customize iPhone App Icons
-            </a>
-            <a
-              class="tutorial-item"
-              href="customicon_cn.html"
-              data-lang="zh"
-            >
-              ✨ 通过快捷指令自定义 App Icon
-            </a>
-            <a
-              class="tutorial-item"
-              href="customicon_jp.html"
-              data-lang="ja"
-            >
-              ✨ アプリアイコンのカスタマイズ方法
-            </a>
-            <a
-              class="tutorial-item"
-              href="configure_wallpaper_shortcuts_en.html"
-              data-lang="en"
-            >
-              ✨ Configure Shortcuts for Automatic Wallpaper Changes
-            </a>
-            <a
-              class="tutorial-item"
-              href="todo_wallpaper_en.html"
-              data-lang="en"
-            >
-              ✨ Configure Shortcuts for Automatic Todo Wallpaper Changes
-            </a>
-            <a
-              class="tutorial-item"
-              href="how_to_add_widgets.html"
-              data-lang="en"
-            >
-              ✨ How to Add Widgets
-            </a>
-            <a
-              class="tutorial-item"
-              href="widget_tap_open_app_en.html"
-              data-lang="en"
-            >
-              ✨ Open an App on Widget Tap
-            </a>
-            <a
-              class="tutorial-item"
-              href="add_widgets_cn.html"
-              data-lang="zh"
-            >
-              ✨ 如何添加小组件
-            </a>
-            <a
-              class="tutorial-item"
-              href="widget_tap_open_app_cn.html"
-              data-lang="zh"
-            >
-              ✨ 小组件点击跳转 App
-            </a>
-            <a
-              class="tutorial-item"
-              href="configure_wallpaper_shortcuts_cn.html"
-              data-lang="zh"
-            >
-              ✨ 配置自动更换壁纸的快捷指令
-            </a>
-            <a
-              class="tutorial-item"
-              href="todo_wallpaper_cn.html"
-              data-lang="zh"
-            >
-              ✨ 配置自动更换 Todo 壁纸的快捷指令
-            </a>
-            <a
-              class="tutorial-item"
-              href="add_widgets_jp.html"
-              data-lang="ja"
-            >
-              ✨ ウィジェットの追加方法
-            </a>
-            <a
-              class="tutorial-item"
-              href="widget_tap_open_app_jp.html"
-              data-lang="ja"
-            >
-              ✨ ウィジェットタップで App を起動
-            </a>
-            <a
-              class="tutorial-item"
-              href="configure_wallpaper_shortcuts_jp.html"
-              data-lang="ja"
-            >
-              ✨ 壁紙の自動変更ショートカットの設定
-            </a>
-            <a
-              class="tutorial-item"
-              href="todo_wallpaper_jp.html"
-              data-lang="ja"
-            >
-              ✨ Todo 壁紙を自動変更するショートカットの設定
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <div class="container footer-links">
-        <span>© 2026 minimalist</span>
-        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
-        <a href="terms.html" data-i18n="footer.terms">Terms of Use</a>
-      </div>
-    </footer>
-    <script src="i18n.js"></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/art/phase4.png">
+<title>Minimalist — Your Home Screen, back to basics</title>
+<meta name="description" content="Build a quieter iPhone Home Screen with a few essential apps, matching icons and wallpaper, and widgets you can read at a glance.">
+<link rel="stylesheet" href="home.css">
+<script defer src="i18n.js"></script>
+</head>
+<body data-page="landing">
+<header><a class="brand" href="/">Minimalist</a>
+<nav><a href="#get-started" data-i18n="new.guides">Guides</a><span>
+<button class="language-option" data-lang="en">EN</button>
+<button class="language-option" data-lang="zh">中文</button>
+<button class="language-option" data-lang="ja">日本語</button></span></nav></header>
+<main>
+<section class="hero" id="vision">
+<div class="copy">
+<h1><span data-i18n="new.first">Your Home Screen,</span> <span data-i18n="new.last">back to basics.</span></h1>
+<p data-i18n="new.tag">Keep what matters close. Leave room for the rest.</p>
+<a class="cta" href="https://apps.apple.com/app/id6757589367"><span data-i18n="new.download">Get it on the App Store</span> ↗</a>
+</div>
+<figure class="device">
+<div class="stage" aria-hidden="true">
+<div class="open"><img src="art/case-matched-open.png" fetchpriority="high" alt="iPhone Duo"></div>
+<div class="fold"><img src="art/case-matched-closed.png" alt="iPhone Duo"></div>
+</div>
+<figcaption class="switch">
+<label><input type="radio" name="screen" checked><span data-i18n="new.open">Unfolded</span></label>
+<label><input type="radio" name="screen" value="fold"><span data-i18n="new.fold">Folded</span></label>
+</figcaption>
+</figure>
+</section>
+<section class="story" id="features">
+<article>
+<figure class="layout">
+<div class="icons">
+<img src="art/Map.png" alt="Maps"><img src="art/Photos.png" alt="Photos">
+<img src="art/Reminders.png" alt="Reminders"><img src="art/Files.png" alt="Files">
+</div>
+<div class="dock"><img src="art/Safari.png" alt="Safari"><img src="art/Messages.png" alt="Messages"></div>
+<figcaption class="switch">
+<label><input type="radio" name="wall" checked><span data-i18n="new.match">Matching wallpaper</span></label>
+<label><input type="radio" name="wall" value="white"><span data-i18n="new.white">White wallpaper</span></label>
+</figcaption>
+</figure>
+<div><h2 data-i18n="new.layout">Four apps for today.</h2>
+<p data-i18n="new.shoot">On a shoot, I keep Maps, Reminders, Files and Photos on the first page. Safari and Messages stay in the Dock, one tap away on every page.</p>
+<p data-i18n="new.paper">Match the wallpaper to the icon background and the edges disappear.</p>
+<a class="download" href="art/F0F3FA.png" download="Minimalist-F0F3FA.png"><span data-i18n="new.save">Save wallpaper</span> · #F0F3FA ↓</a>
+</div>
+</article>
+<article>
+<div><h2 data-i18n="new.life">Room for a little life.</h2>
+<p data-i18n="new.moon">A glance at the moon above the cat tells you tonight’s phase. Hide the text and let the illustration do the talking.</p></div>
+<div class="scene" aria-hidden="true">
+<i></i><img class="cat" src="art/phase1.png" alt=""><img class="head" src="art/phase2.png" alt=""><img class="tail" src="art/phase3.png" alt=""><img class="leaf" src="art/phase4.png" alt="">
+</div>
+</article>
+</section>
+<section id="get-started"><h2 data-i18n="new.guides">Guides</h2><div class="links">
+<a class="tutorial-item" href="customicon_en.html" data-lang="en">Customize iPhone App Icons</a>
+<a class="tutorial-item" href="customicon_cn.html" data-lang="zh">通过快捷指令自定义 App Icon</a>
+<a class="tutorial-item" href="customicon_jp.html" data-lang="ja">アプリアイコンのカスタマイズ方法</a>
+<a class="tutorial-item" href="configure_wallpaper_shortcuts_en.html" data-lang="en">Configure Shortcuts for Automatic Wallpaper Changes</a>
+<a class="tutorial-item" href="todo_wallpaper_en.html" data-lang="en">Configure Shortcuts for Automatic Todo Wallpaper Changes</a>
+<a class="tutorial-item" href="how_to_add_widgets.html" data-lang="en">How to Add Widgets</a>
+<a class="tutorial-item" href="widget_tap_open_app_en.html" data-lang="en">Open an App on Widget Tap</a>
+<a class="tutorial-item" href="add_widgets_cn.html" data-lang="zh">如何添加小组件</a>
+<a class="tutorial-item" href="widget_tap_open_app_cn.html" data-lang="zh">小组件点击跳转 App</a>
+<a class="tutorial-item" href="configure_wallpaper_shortcuts_cn.html" data-lang="zh">配置自动更换壁纸的快捷指令</a>
+<a class="tutorial-item" href="todo_wallpaper_cn.html" data-lang="zh">配置自动更换 Todo 壁纸的快捷指令</a>
+<a class="tutorial-item" href="add_widgets_jp.html" data-lang="ja">ウィジェットの追加方法</a>
+<a class="tutorial-item" href="widget_tap_open_app_jp.html" data-lang="ja">ウィジェットタップで App を起動</a>
+<a class="tutorial-item" href="configure_wallpaper_shortcuts_jp.html" data-lang="ja">壁紙の自動変更ショートカットの設定</a>
+<a class="tutorial-item" href="todo_wallpaper_jp.html" data-lang="ja">Todo 壁紙を自動変更するショートカットの設定</a></div></section>
+</main>
+<footer><em>Minimalist</em><a href="privacy.html" data-i18n="footer.privacy">Privacy</a><a href="terms.html" data-i18n="footer.terms">Terms</a></footer>
+</body></html>

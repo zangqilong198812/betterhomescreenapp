@@ -417,6 +417,67 @@
     }
   };
 
+  const home = {
+    "en": {
+        "new.guides": "Guides",
+        "new.download": "Get it on the App Store",
+        "page.landing.title": "Minimalist — Your Home Screen, back to basics",
+        "page.landing.description": "Build a quieter iPhone Home Screen with matching icons, wallpaper and widgets you can read at a glance.",
+        "new.first": "Your Home Screen,",
+        "new.last": "back to basics.",
+        "new.tag": "Just what you need, right where you need it.",
+        "new.open": "Unfolded",
+        "new.fold": "Folded",
+        "new.match": "Matching wallpaper",
+        "new.white": "White wallpaper",
+        "new.layout": "Four apps for a shoot.",
+        "new.shoot": "Maps to find the entrance. Reminders to check my gear. Files for the storyboard. Photos to review each take. Safari and Messages stay in the Dock so I can reach them from any page.",
+        "new.paper": "Match the wallpaper to the icons and their edges disappear.",
+        "new.save": "Save wallpaper",
+        "new.life": "Room for a little life.",
+        "new.moon": "The moon behind the cat follows the lunar cycle. Hide the text and see tonight’s moon at a glance."
+    },
+    "zh": {
+        "new.guides": "使用教程",
+        "new.download": "在 App Store 下载",
+        "page.landing.title": "极简桌面 · 让桌面返璞归真",
+        "page.landing.description": "用同色壁纸、细描边图标和会动的小组件，给常用的 App 留个顺手的位置。",
+        "new.first": "让桌面",
+        "new.last": "返璞归真。",
+        "new.tag": "简约而不简单。",
+        "new.open": "展开",
+        "new.fold": "合上",
+        "new.match": "同色壁纸",
+        "new.white": "白色壁纸",
+        "new.layout": "首页，只留今天要用的。",
+        "new.shoot": "拍摄日，用地图找路，用提醒事项核对器材。文件里有分镜，照片里能回看刚拍的片段。查资料、回消息，在哪一页都要用，Safari 和信息就留在 Dock。",
+        "new.paper": "壁纸和图标选同一个底色，图标的边界就淡了。",
+        "new.save": "保存同色壁纸",
+        "new.life": "留一点空，也留一点生动。",
+        "new.moon": "黑猫身后的月亮，随月相盈亏。藏起文字，也能一眼看懂今晚的月色。"
+    },
+    "ja": {
+        "new.guides": "使い方",
+        "new.download": "App Store でダウンロード",
+        "page.landing.title": "Minimalist · ホーム画面をシンプルに",
+        "page.landing.description": "アイコンと壁紙の色を揃え、よく使うアプリと小さな動きをホーム画面に。",
+        "new.first": "ホーム画面を、",
+        "new.last": "もっとシンプルに。",
+        "new.tag": "必要なものが、自然と手に届く。",
+        "new.open": "開いたとき",
+        "new.fold": "閉じたとき",
+        "new.match": "同じ色の壁紙",
+        "new.white": "白い壁紙",
+        "new.layout": "撮影の日は、4つだけ。",
+        "new.shoot": "マップで入口を探し、リマインダーで機材を確認。ファイルで絵コンテを見て、写真で撮影した映像を見返します。どのページでも使う Safari とメッセージは Dock に。",
+        "new.paper": "壁紙とアイコンの背景色を揃えると、四角い枠が消えます。",
+        "new.save": "壁紙を保存",
+        "new.life": "余白に、小さな動きを。",
+        "new.moon": "黒猫の後ろの月は、実際の月に合わせて満ち欠けします。文字を隠しても、今夜の月の形がひと目でわかります。"
+    }
+};
+  for (const lang of supported) Object.assign(translations[lang], home[lang]);
+
   const getPreferredLanguage = () => {
     const saved = localStorage.getItem("minimalist-lang");
     if (supported.includes(saved)) {

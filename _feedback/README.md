@@ -1,0 +1,9 @@
+# Minimalist on Cloudflare
+
+The Worker serves the site at https://minimalist.rethinking.art and stores feedback in D1. The previous GitHub Pages site and its CNAME remain available to older app builds. Keep published tutorial URLs, including their .html extensions.
+
+From this directory run `sh build.sh && wrangler deploy` after changing any site files. Only public/ is uploaded as static assets. For a fresh database run `wrangler d1 execute minimalist-feedback --remote --file schema.sql`. Set or rotate the admin key with `wrangler secret put ADMIN_TOKEN`. Keep the key out of the repository.
+
+For development, set ADMIN_TOKEN in a local .dev.vars file. Run `sh build.sh`, `wrangler d1 execute minimalist-feedback --local --file schema.sql`, then `wrangler dev --local`. Visit /admin/ to read messages. The admin key is held in page memory and cleared on reload.
+
+POST /feedback accepts a UUID v4 id, message (1–2000 characters) and optional email. Reuse the same ID for identical retries. GET /admin/feedback supports status (open, done, all) and before (exclusive sequence cursor). PATCH /admin/feedback accepts seq and done. Both admin operations require bearer authentication.
