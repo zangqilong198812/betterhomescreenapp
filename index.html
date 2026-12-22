@@ -5,21 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="/art/phase4.png">
 <title>Minimalist — Your Home Screen, back to basics</title>
-<meta name="description" content="Build a quieter iPhone Home Screen with a few essential apps, matching icons and wallpaper, and widgets you can read at a glance.">
+<meta name="description" content="Build a quieter iPhone Home Screen with matching icons, wallpaper and widgets you can read at a glance.">
 <link rel="stylesheet" href="home.css">
 <script defer src="i18n.js"></script>
 </head>
 <body data-page="landing">
-<header><a class="brand" href="/">Minimalist</a>
+<header><a class="brand" href="/" data-i18n="brand">Minimalist</a>
 <nav><a href="#get-started" data-i18n="new.guides">Guides</a><span>
 <button class="language-option" data-lang="en">EN</button>
-<button class="language-option" data-lang="zh">中文</button>
+<button class="language-option" data-lang="zh">简体</button>
+<button class="language-option" data-lang="zh-Hant">繁體</button>
 <button class="language-option" data-lang="ja">日本語</button></span></nav></header>
 <main>
 <section class="hero" id="vision">
 <div class="copy">
 <h1><span data-i18n="new.first">Your Home Screen,</span> <span data-i18n="new.last">back to basics.</span></h1>
-<p data-i18n="new.tag">Keep what matters close. Leave room for the rest.</p>
+<p data-i18n="new.tag">Just what you need, right where you need it.</p>
 <a class="cta" href="https://apps.apple.com/app/id6757589367"><span data-i18n="new.download">Get it on the App Store</span> ↗</a>
 </div>
 <figure class="device">
@@ -37,45 +38,35 @@
 <article>
 <figure class="layout">
 <div class="icons">
-<img src="art/Map.png" alt="Maps"><img src="art/Photos.png" alt="Photos">
-<img src="art/Reminders.png" alt="Reminders"><img src="art/Files.png" alt="Files">
+<img src="art/Map.png" alt="Maps" data-i18n-attr="alt" data-i18n="icon.Maps"><img src="art/Photos.png" alt="Photos" data-i18n-attr="alt" data-i18n="icon.Photos">
+<img src="art/Reminders.png" alt="Reminders" data-i18n-attr="alt" data-i18n="icon.Reminders"><img src="art/Files.png" alt="Files" data-i18n-attr="alt" data-i18n="icon.Files">
 </div>
-<div class="dock"><img src="art/Safari.png" alt="Safari"><img src="art/Messages.png" alt="Messages"></div>
+<div class="dock"><img src="art/Safari.png" alt="Safari"><img src="art/Messages.png" alt="Messages" data-i18n-attr="alt" data-i18n="icon.Messages"></div>
 <figcaption class="switch">
 <label><input type="radio" name="wall" checked><span data-i18n="new.match">Matching wallpaper</span></label>
 <label><input type="radio" name="wall" value="white"><span data-i18n="new.white">White wallpaper</span></label>
 </figcaption>
 </figure>
-<div><h2 data-i18n="new.layout">Four apps for today.</h2>
-<p data-i18n="new.shoot">On a shoot, I keep Maps, Reminders, Files and Photos on the first page. Safari and Messages stay in the Dock, one tap away on every page.</p>
-<p data-i18n="new.paper">Match the wallpaper to the icon background and the edges disappear.</p>
+<div><h2 data-i18n="new.layout">Four apps for a shoot.</h2>
+<p data-i18n="new.shoot">Maps to find the entrance. Reminders to check my gear. Files for the storyboard. Photos to review each take. Safari and Messages stay in the Dock so I can reach them from any page.</p>
+<p data-i18n="new.paper">Match the wallpaper to the icons and their edges disappear.</p>
 <a class="download" href="art/F0F3FA.png" download="Minimalist-F0F3FA.png"><span data-i18n="new.save">Save wallpaper</span> · #F0F3FA ↓</a>
 </div>
 </article>
 <article>
 <div><h2 data-i18n="new.life">Room for a little life.</h2>
-<p data-i18n="new.moon">A glance at the moon above the cat tells you tonight’s phase. Hide the text and let the illustration do the talking.</p></div>
+<p data-i18n="new.moon">The moon behind the cat follows the lunar cycle. Hide the text and see tonight’s moon at a glance.</p></div>
 <div class="scene" aria-hidden="true">
 <i></i><img class="cat" src="art/phase1.png" alt=""><img class="head" src="art/phase2.png" alt=""><img class="tail" src="art/phase3.png" alt=""><img class="leaf" src="art/phase4.png" alt="">
 </div>
 </article>
 </section>
 <section id="get-started"><h2 data-i18n="new.guides">Guides</h2><div class="links">
-<a class="tutorial-item" href="customicon_en.html" data-lang="en">Customize iPhone App Icons</a>
-<a class="tutorial-item" href="customicon_cn.html" data-lang="zh">通过快捷指令自定义 App Icon</a>
-<a class="tutorial-item" href="customicon_jp.html" data-lang="ja">アプリアイコンのカスタマイズ方法</a>
-<a class="tutorial-item" href="configure_wallpaper_shortcuts_en.html" data-lang="en">Configure Shortcuts for Automatic Wallpaper Changes</a>
-<a class="tutorial-item" href="todo_wallpaper_en.html" data-lang="en">Configure Shortcuts for Automatic Todo Wallpaper Changes</a>
-<a class="tutorial-item" href="how_to_add_widgets.html" data-lang="en">How to Add Widgets</a>
-<a class="tutorial-item" href="widget_tap_open_app_en.html" data-lang="en">Open an App on Widget Tap</a>
-<a class="tutorial-item" href="add_widgets_cn.html" data-lang="zh">如何添加小组件</a>
-<a class="tutorial-item" href="widget_tap_open_app_cn.html" data-lang="zh">小组件点击跳转 App</a>
-<a class="tutorial-item" href="configure_wallpaper_shortcuts_cn.html" data-lang="zh">配置自动更换壁纸的快捷指令</a>
-<a class="tutorial-item" href="todo_wallpaper_cn.html" data-lang="zh">配置自动更换 Todo 壁纸的快捷指令</a>
-<a class="tutorial-item" href="add_widgets_jp.html" data-lang="ja">ウィジェットの追加方法</a>
-<a class="tutorial-item" href="widget_tap_open_app_jp.html" data-lang="ja">ウィジェットタップで App を起動</a>
-<a class="tutorial-item" href="configure_wallpaper_shortcuts_jp.html" data-lang="ja">壁紙の自動変更ショートカットの設定</a>
-<a class="tutorial-item" href="todo_wallpaper_jp.html" data-lang="ja">Todo 壁紙を自動変更するショートカットの設定</a></div></section>
+<a class="tutorial-item" href="customicon_en.html" data-i18n="guide.icons">Customize app icons</a>
+<a class="tutorial-item" href="how_to_add_widgets.html" data-i18n="guide.widgets">Add a widget and choose a design</a>
+<a class="tutorial-item" href="widget_tap_open_app_en.html" data-i18n="guide.launch">Open an app from a widget</a>
+<a class="tutorial-item" href="configure_wallpaper_shortcuts_en.html" data-i18n="guide.wallpaper">Automate wallpaper changes</a>
+<a class="tutorial-item" href="todo_wallpaper_en.html" data-i18n="guide.todo">Update a to-do wallpaper automatically</a></div></section>
 </main>
-<footer><em>Minimalist</em><a href="privacy.html" data-i18n="footer.privacy">Privacy</a><a href="terms.html" data-i18n="footer.terms">Terms</a></footer>
+<footer><em data-i18n="brand">Minimalist</em><a href="privacy.html" data-i18n="footer.privacy">Privacy</a><a href="terms.html" data-i18n="footer.terms">Terms</a></footer>
 </body></html>

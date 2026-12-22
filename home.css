@@ -17,6 +17,8 @@ button.is-active{color:#161618;font-weight:650}
 @keyframes look{50%{transform:rotate(-9deg)}}
 @keyframes wave{50%{transform:rotate(-9deg)}}
 @keyframes float{50%{transform:translate(-75%,90%) rotate(-43deg)}}
+header .brand,nav span{white-space:nowrap}
+@media(max-width:365px){nav button{padding-inline:3px}header .brand{font-size:21px}}
 @media(prefers-reduced-motion:reduce){.scene img{animation:none}}
 h2{font-size:clamp(24px,3vw,36px);font-weight:550;letter-spacing:-.035em;margin:0 0 30px}
 #get-started{display:grid;grid-template-columns:1fr 2fr}
@@ -83,4 +85,6 @@ article{display:flex;flex-direction:column;align-items:stretch;gap:34px;max-widt
 h2{margin-bottom:20px}
 #get-started{display:block;padding:42px 0}
 footer{margin-top:24px}nav>a{display:none}}
+header .brand,nav span{white-space:nowrap}
+@media(max-width:365px){nav button{padding-inline:3px}header .brand{font-size:21px}}
 @media(prefers-reduced-motion:reduce){.open,.fold,.layout{transition:none}}

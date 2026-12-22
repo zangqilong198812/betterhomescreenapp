@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>アプリアイコンのカスタマイズ方法 | minimalist</title>
+    <title>アプリアイコンのカスタマイズ方法 | Minimalist</title>
     <meta
       name="description"
       content="ショートカットでアプリアイコンをカスタマイズする方法。"
@@ -13,15 +13,16 @@
   <body>
     <header>
       <div class="container nav">
-        <div class="logo">minimalist</div>
+        <div class="logo" data-i18n="brand">Minimalist</div>
         <nav class="nav-links">
-          <a href="index.html" data-i18n="nav.home">Home</a>
-          <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
-          <a href="terms.html" data-i18n="nav.terms">Terms</a>
+          <a href="index.html" data-i18n="nav.home">ホーム</a>
+          <a href="privacy.html" data-i18n="nav.privacy">プライバシー</a>
+          <a href="terms.html" data-i18n="nav.terms">利用規約</a>
         </nav>
         <div class="language-switch">
           <button class="language-option" data-lang="en" type="button">EN</button>
-          <button class="language-option" data-lang="zh" type="button">中文</button>
+          <button class="language-option" data-lang="zh" type="button">简体</button>
+          <button class="language-option" data-lang="zh-Hant" type="button">繁體</button>
           <button class="language-option" data-lang="ja" type="button">日本語</button>
         </div>
       </div>
@@ -33,15 +34,13 @@
       <div class="markdown-content">
         <h2>テーマリソースをファイルアプリにダウンロード</h2>
         <ul>
-          <li>
-            アプリ内で「ダウンロード」をタップ
+          <li>Minimalist でテーマを選び、<strong>「取得」</strong>→<strong>「パックをダウンロード」</strong>の順にタップします。ダウンロードには Pro が必要です。
             <img
               src="https://rtquickidea.oss-cn-beijing.aliyuncs.com/besttheme/TutorialPic/Resource/jp/IMG_0036-portrait.png"
               alt="ダウンロード"
             />
           </li>
-          <li>
-            ダウンロード完了後、共有ウィンドウが表示されるので「ファイルに保存」を選択
+          <li>共有メニューで<strong>「“ファイル”に保存」</strong>をタップします。
             <img
               src="https://rtquickidea.oss-cn-beijing.aliyuncs.com/besttheme/TutorialPic/Resource/jp/IMG_0037-portrait.png"
               alt="ファイルに保存"
@@ -54,8 +53,7 @@
               alt="ファイルアプリ"
             />
           </li>
-          <li>
-            「最近」にダウンロードしたテーマファイルが表示されるので、タップして解凍
+          <li>「最近使った項目」でダウンロードした ZIP ファイルをタップして展開します。
             <img
               src="https://rtquickidea.oss-cn-beijing.aliyuncs.com/besttheme/TutorialPic/Resource/jp/IMG_0039-portrait.png"
               alt="解凍"
@@ -63,7 +61,7 @@
           </li>
         </ul>
 
-        <h2>ショートカットでカスタムアイコンを設定</h2>
+        <h2>アプリを開くショートカットを作成する</h2>
         <ul>
           <li>
             ショートカットアプリを開く
@@ -79,15 +77,13 @@
               alt="新規ショートカット"
             />
           </li>
-          <li>
-            操作検索で「アプリを開く」を検索
+          <li><strong>「アプリを開く」</strong>を検索して追加します。
             <img
               src="https://rtquickidea.oss-cn-beijing.aliyuncs.com/besttheme/TutorialPic/Resource/jp/IMG_0042-portrait.png"
               alt="アプリを開く"
             />
           </li>
-          <li>
-            「App」を選択し、置き換えたいアプリを選ぶ
+          <li><strong>「アプリ」</strong>をタップして、アイコンから開きたいアプリを選びます。
             <img
               src="https://rtquickidea.oss-cn-beijing.aliyuncs.com/besttheme/TutorialPic/Resource/jp/IMG_0043-portrait.png"
               alt="アプリ選択"
@@ -125,8 +121,7 @@
               alt="アイコンを選択"
             />
           </li>
-          <li>
-            「追加」をタップで置き換え完了
+          <li><strong>「追加」</strong>をタップすると、ホーム画面にショートカットが追加されます。元のアプリのアイコンも残ります。
             <img
               src="https://rtquickidea.oss-cn-beijing.aliyuncs.com/besttheme/TutorialPic/Resource/jp/IMG_0047-portrait.png"
               alt="完了"
@@ -136,16 +131,16 @@
       </div>
       <p class="subtle">
         <a href="index.html#get-started" data-i18n="footer.back"
-          >Back to Get Started</a
+          >使い方に戻る</a
         >
       </p>
     </main>
 
     <footer>
       <div class="container footer-links">
-        <span>© 2026 minimalist</span>
-        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
-        <a href="terms.html" data-i18n="footer.terms">Terms of Use</a>
+        <span>© 2026 <span data-i18n="brand">Minimalist</span></span>
+        <a href="privacy.html" data-i18n="footer.privacy">プライバシーポリシー</a>
+        <a href="terms.html" data-i18n="footer.terms">利用規約</a>
       </div>
     </footer>
     <script src="i18n.js"></script>

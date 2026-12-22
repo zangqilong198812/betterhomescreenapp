@@ -1,6 +1,5 @@
 (() => {
-  const supported = ["en", "zh", "ja"];
-  const languageLabels = { en: "English", zh: "中文", ja: "日本語" };
+  const supported = ["en", "zh", "zh-Hant", "ja"];
 
   const translations = {
     en: {
@@ -41,11 +40,11 @@
         "Choose a tutorial to learn how to customize your minimalist setup.",
       "footer.privacy": "Privacy Policy",
       "footer.terms": "Terms of Use",
-      "footer.back": "Back to Get Started",
+      "footer.back": "Back to guides",
       "page.home.title": "minimalist | Minimal Desktop",
       "page.home.description":
         "minimalist is a minimal desktop app offering themed icons, widgets, and wallpapers to restore clarity and focus.",
-      "page.privacy.title": "Privacy Policy | minimalist",
+      "page.privacy.title": "Privacy Policy | Minimalist",
       "page.privacy.description":
         "Privacy Policy for minimalist. Learn how we collect, use, and protect information.",
       "page.privacy.heading": "Privacy Policy",
@@ -106,7 +105,7 @@
       "privacy.contact.title": "Contact Us",
       "privacy.contact.body":
         "If you have questions about this Privacy Policy, please email <a href=\"mailto:hello@minimalist.app\">hello@minimalist.app</a>.",
-      "page.terms.title": "Terms of Use | minimalist",
+      "page.terms.title": "Terms of Use | Minimalist",
       "page.terms.description":
         "Terms of Use for minimalist. Read the conditions for using the service.",
       "page.terms.heading": "Terms of Use",
@@ -185,11 +184,11 @@
       "section.tutorials.subtitle": "选择一个教程，快速完成极简桌面设置。",
       "footer.privacy": "隐私政策",
       "footer.terms": "用户协议",
-      "footer.back": "返回开始使用",
+      "footer.back": "返回使用教程",
       "page.home.title": "minimalist | 极简桌面",
       "page.home.description":
         "minimalist 是一款极简桌面应用，提供主题图标、组件与壁纸，重塑桌面秩序与专注。",
-      "page.privacy.title": "隐私政策 | minimalist",
+      "page.privacy.title": "隐私政策 | 极简桌面",
       "page.privacy.description": "minimalist 隐私政策，说明我们如何处理你的数据。",
       "page.privacy.heading": "隐私政策",
       "page.privacy.updated": "最后更新：2026 年 1 月 20 日",
@@ -239,7 +238,7 @@
       "privacy.contact.title": "联系我们",
       "privacy.contact.body":
         "如有任何问题，请发送邮件至 <a href=\"mailto:hello@minimalist.app\">hello@minimalist.app</a>。",
-      "page.terms.title": "用户协议 | minimalist",
+      "page.terms.title": "用户协议 | 极简桌面",
       "page.terms.description": "minimalist 用户协议，说明使用产品的基本条款。",
       "page.terms.heading": "用户协议",
       "page.terms.updated": "最后更新：2026 年 1 月 20 日",
@@ -283,6 +282,107 @@
       "terms.contact.body":
         "如有任何问题，请发送邮件至 <a href=\"mailto:hello@minimalist.app\">hello@minimalist.app</a>。"
     },
+    "zh-Hant": {
+      "nav.features": "功能",
+      "nav.vision": "理念",
+      "nav.getStarted": "開始使用",
+      "nav.privacy": "隱私權政策",
+      "nav.terms": "使用條款",
+      "nav.home": "首頁",
+      "hero.title": "極簡桌面，從此更專注",
+      "hero.subtitle": "minimalist 為你的桌面提供統一風格的圖像、小工具與背景圖片，去除噪音，留下真正重要的資訊。",
+      "hero.primaryCta": "取得 App",
+      "hero.secondaryCta": "檢視功能",
+      "section.features.title": "核心功能",
+      "section.features.subtitle": "圍繞極簡與效率設計，讓桌面更清晰有序。",
+      "feature.icons.title": "主題圖像",
+      "feature.icons.body": "統一風格的圖像素材，讓每個 App 都融入整體設計。",
+      "feature.widgets.title": "主題小工具",
+      "feature.widgets.body": "小工具與主題相互呼應，資訊一目了然。",
+      "feature.wallpapers.title": "主題背景圖片",
+      "feature.wallpapers.body": "精選背景圖片與圖像、小工具相呼應，保持視覺一致性。",
+      "feature.refresh.title": "桌面重塑",
+      "feature.refresh.body": "用極簡風格重塑桌面層級，減少干擾，提升專注。",
+      "feature.flow.title": "遠離資訊流",
+      "feature.flow.body": "屏蔽雜亂資訊流，幫助你更快進入高效狀態。",
+      "section.vision.title": "我們的理念",
+      "section.vision.body": "讓桌面回歸簡單，每次點亮螢幕，都能看清重要的事。",
+      "section.tutorials.title": "開始使用",
+      "section.tutorials.subtitle": "選擇一個教學，快速完成極簡桌面設定。",
+      "footer.privacy": "隱私權政策",
+      "footer.terms": "使用條款",
+      "footer.back": "返回使用教學",
+      "page.home.title": "minimalist | 極簡桌面",
+      "page.home.description": "minimalist 是一款極簡桌面 App，提供主題圖像、小工具與背景圖片，重塑桌面秩序與專注。",
+      "page.privacy.title": "隱私權政策 | 極簡桌面",
+      "page.privacy.description": "minimalist 隱私權政策，說明我們如何處理你的資料。",
+      "page.privacy.heading": "隱私權政策",
+      "page.privacy.updated": "最後更新：2026 年 1 月 20 日",
+      "privacy.intro": "本隱私權政策說明 minimalist（「我們」）在你使用 App、網站及相關服務（統稱「服務」）時如何收集、使用與保護資訊。",
+      "privacy.collect.title": "我們收集的資訊",
+      "privacy.collect.body": "我們可能透過以下方式收集資訊：",
+      "privacy.collect.item1": "你提供的資訊：當你聯絡我們或尋求支援時，我們可能收集你的電子郵件及訊息內容。",
+      "privacy.collect.item2": "裝置與使用資料：App 可能收集裝置資訊（如裝置型號、系統版本、語言、App 版本）以及使用分析（如功能使用與效能指標）。",
+      "privacy.collect.item3": "診斷與崩潰資料：我們可能收到崩潰記錄和診斷資料以提升穩定性。",
+      "privacy.collect.item4": "內容分發記錄：下載主題、小工具或背景圖片時，託管服務可能處理 IP、請求時間和檔案等記錄。",
+      "privacy.use.title": "資訊的使用方式",
+      "privacy.use.item1": "提供並改進主題圖像、小工具與背景圖片內容。",
+      "privacy.use.item2": "維護服務的效能、穩定性與安全性。",
+      "privacy.use.item3": "回應諮詢並提供客戶支援。",
+      "privacy.use.item4": "分析使用趨勢以改善使用體驗。",
+      "privacy.share.title": "資訊的共享",
+      "privacy.share.body": "我們不會出售你的個人資料。我們可能與以下對象共享資料：",
+      "privacy.share.item1": "服務供應商：用於託管、分析與支援的第三方工具。",
+      "privacy.share.item2": "法律要求：因法律、法規或司法程序要求而揭露。",
+      "privacy.share.item3": "業務轉移：如發生合併、收購或資產轉移，資訊可能隨業務轉移。",
+      "privacy.retention.title": "資料保留",
+      "privacy.retention.body": "我們僅在提供服務、履行法律義務、解決爭議及執行協議所需的期限內保留資訊。診斷資料可能保留更短時間。",
+      "privacy.security.title": "安全",
+      "privacy.security.body": "我們採取合理的管理、技術與實體措施保護資訊安全，但任何傳輸或儲存方式都無法保證 100% 安全。",
+      "privacy.rights.title": "你的選擇與權利",
+      "privacy.rights.item1": "你可以在平台提供的設定中選擇退出分析。",
+      "privacy.rights.item2": "你可以請求取用、更正或刪除你的資訊。",
+      "privacy.rights.item3": "若我們根據你的同意處理資料，你可以撤回同意。",
+      "privacy.children.title": "未成年人隱私權",
+      "privacy.children.body": "本服務不面向 13 歲以下兒童，我們不會有意收集其個人資料。如你認為有兒童提供了資訊，請聯絡我們。",
+      "privacy.transfer.title": "國際資料傳輸",
+      "privacy.transfer.body": "你的資訊可能在你所在國家/地區之外處理，我們會採取適當措施確保跨境傳輸保護。",
+      "privacy.changes.title": "政策變更",
+      "privacy.changes.body": "我們可能不時更新本政策，更新版本會發布在本頁面並更新日期。",
+      "privacy.contact.title": "聯絡我們",
+      "privacy.contact.body": "如有任何問題，請傳送郵件至 <a href=\"mailto:hello@minimalist.app\">hello@minimalist.app</a>。",
+      "page.terms.title": "使用條款 | 極簡桌面",
+      "page.terms.description": "minimalist 使用條款，說明使用產品的基本條款。",
+      "page.terms.heading": "使用條款",
+      "page.terms.updated": "最後更新：2026 年 1 月 20 日",
+      "terms.intro": "歡迎使用 minimalist。取用或使用本服務即表示你同意本協議。如不同意，請勿使用。",
+      "terms.service.title": "服務內容",
+      "terms.service.body": "minimalist 提供主題圖像、小工具與背景圖片，幫助你打造極簡桌面體驗。功能可能會調整或更新。",
+      "terms.eligibility.title": "使用資格",
+      "terms.eligibility.body": "你需年滿 13 歲方可使用本服務；未滿 18 歲需徵得監護人同意。",
+      "terms.license.title": "授權",
+      "terms.license.body": "我們授予你有限的、非獨佔、不可轉讓、可撤銷的授權，用於個人非商業用途。",
+      "terms.restrictions.title": "使用限制",
+      "terms.restrictions.item1": "未經授權不得拷貝、轉售或分發素材。",
+      "terms.restrictions.item2": "不得反向工程、反編譯或繞過安全措施。",
+      "terms.restrictions.item3": "不得用於任何違法或有害活動。",
+      "terms.thirdparty.title": "第三方服務",
+      "terms.thirdparty.body": "服務可能依賴第三方的託管、分析或支援工具，你的使用受其條款與隱私權政策約束。",
+      "terms.payments.title": "付費與訂閱",
+      "terms.payments.body": "如提供付費功能，將在購買時說明價格與計費條款。訂閱（如有）由 App Store 管理並遵循其規則。",
+      "terms.ip.title": "智慧財產權",
+      "terms.ip.body": "服務及相關內容歸 minimalist 或其授權人所有，受智慧財產權法保護。未明確授予的權利均保留。",
+      "terms.disclaimer.title": "免責聲明",
+      "terms.disclaimer.body": "服務依現況及可用狀態提供，我們不保證服務始終可用或無錯誤。",
+      "terms.liability.title": "責任限制",
+      "terms.liability.body": "在法律允許範圍內，minimalist 不對因使用服務產生的間接、附帶、特殊或懲罰性損失負責。",
+      "terms.termination.title": "終止",
+      "terms.termination.body": "如你違反本協議或法律要求，我們可暫停或終止服務。",
+      "terms.changes.title": "協議變更",
+      "terms.changes.body": "我們可能不時更新本協議，更新版本將發布於本頁面並註明日期。",
+      "terms.contact.title": "聯絡我們",
+      "terms.contact.body": "如有任何問題，請傳送郵件至 <a href=\"mailto:hello@minimalist.app\">hello@minimalist.app</a>。"
+    },
     ja: {
       "nav.features": "機能",
       "nav.vision": "理念",
@@ -314,11 +414,11 @@
       "section.tutorials.subtitle": "チュートリアルを選んでセットアップを始めましょう。",
       "footer.privacy": "プライバシーポリシー",
       "footer.terms": "利用規約",
-      "footer.back": "はじめにへ戻る",
+      "footer.back": "使い方に戻る",
       "page.home.title": "minimalist | ミニマルデスクトップ",
       "page.home.description":
         "minimalist はテーマアイコン、ウィジェット、壁紙で集中できるデスクトップ体験を提供します。",
-      "page.privacy.title": "プライバシーポリシー | minimalist",
+      "page.privacy.title": "プライバシーポリシー | Minimalist",
       "page.privacy.description":
         "minimalist のプライバシーポリシー。情報の収集・利用・保護について説明します。",
       "page.privacy.heading": "プライバシーポリシー",
@@ -370,7 +470,7 @@
       "privacy.contact.title": "お問い合わせ",
       "privacy.contact.body":
         "本ポリシーに関するお問い合わせは <a href=\"mailto:hello@minimalist.app\">hello@minimalist.app</a> までご連絡ください。",
-      "page.terms.title": "利用規約 | minimalist",
+      "page.terms.title": "利用規約 | Minimalist",
       "page.terms.description":
         "minimalist の利用規約。サービスの利用条件を説明します。",
       "page.terms.heading": "利用規約",
@@ -419,6 +519,21 @@
 
   const home = {
     "en": {
+        "brand": "Minimalist",
+        "switch.en": "Switch to English",
+        "switch.zh": "Switch to Simplified Chinese",
+        "switch.zh-Hant": "Switch to Traditional Chinese",
+        "switch.ja": "Switch to Japanese",
+        "icon.Maps": "Maps",
+        "icon.Photos": "Photos",
+        "icon.Reminders": "Reminders",
+        "icon.Files": "Files",
+        "icon.Messages": "Messages",
+        "guide.icons": "Customize app icons",
+        "guide.widgets": "Add a widget and choose a design",
+        "guide.launch": "Open an app from a widget",
+        "guide.wallpaper": "Automate wallpaper changes",
+        "guide.todo": "Update a to-do wallpaper automatically",
         "new.guides": "Guides",
         "new.download": "Get it on the App Store",
         "page.landing.title": "Minimalist — Your Home Screen, back to basics",
@@ -438,6 +553,21 @@
         "new.moon": "The moon behind the cat follows the lunar cycle. Hide the text and see tonight’s moon at a glance."
     },
     "zh": {
+        "brand": "极简桌面",
+        "switch.en": "切换到英文",
+        "switch.zh": "切换到简体中文",
+        "switch.zh-Hant": "切换到繁体中文",
+        "switch.ja": "切换到日文",
+        "icon.Maps": "地图",
+        "icon.Photos": "照片",
+        "icon.Reminders": "提醒事项",
+        "icon.Files": "文件",
+        "icon.Messages": "信息",
+        "guide.icons": "用快捷指令自定义 App 图标",
+        "guide.widgets": "添加小组件并选择款式",
+        "guide.launch": "轻点小组件打开 App",
+        "guide.wallpaper": "自动更换壁纸",
+        "guide.todo": "自动更新待办壁纸",
         "new.guides": "使用教程",
         "new.download": "在 App Store 下载",
         "page.landing.title": "极简桌面 · 让桌面返璞归真",
@@ -456,7 +586,56 @@
         "new.life": "留一点空，也留一点生动。",
         "new.moon": "黑猫身后的月亮，随月相盈亏。藏起文字，也能一眼看懂今晚的月色。"
     },
+    "zh-Hant": {
+        "brand": "極簡桌面",
+        "switch.en": "切換至英文",
+        "switch.zh": "切換至簡體中文",
+        "switch.ja": "切換至日文",
+        "icon.Maps": "地圖",
+        "icon.Photos": "照片",
+        "icon.Reminders": "提醒事項",
+        "icon.Files": "檔案",
+        "icon.Messages": "訊息",
+        "guide.icons": "用捷徑自訂 App 圖像",
+        "guide.widgets": "加入小工具並選擇款式",
+        "guide.launch": "點一下小工具來開啟 App",
+        "guide.wallpaper": "自動更換背景圖片",
+        "guide.todo": "自動更新待辦事項背景圖片",
+        "new.guides": "使用教學",
+        "new.download": "在 App Store 下載",
+        "page.landing.title": "極簡桌面 · 讓桌面返璞歸真",
+        "page.landing.description": "搭配同色背景圖片、細線條圖像和動態小工具，讓常用的 App 觸手可及。",
+        "new.first": "讓桌面",
+        "new.last": "返璞歸真。",
+        "new.tag": "簡約而不簡單。",
+        "new.open": "展開",
+        "new.fold": "合上",
+        "new.match": "同色背景",
+        "new.white": "白色背景",
+        "new.layout": "第一頁，只留今天會用到的。",
+        "new.shoot": "拍攝當天，用「地圖」找路，用「提醒事項」核對器材。打開「檔案」看分鏡，再到「照片」回看剛拍的片段。查資料、回訊息，哪一頁都用得到，就讓 Safari 和「訊息」留在 Dock。",
+        "new.paper": "讓背景圖片和 App 圖像用上同一種底色，邊界就自然淡去。",
+        "new.save": "儲存同色背景圖片",
+        "new.life": "留一點空白，添一點生動。",
+        "new.moon": "黑貓身後的月亮，跟著月相盈虧。隱藏文字，今晚的月色依然一目了然。",
+        "switch.zh-Hant": "切換至繁體中文"
+    },
     "ja": {
+        "brand": "Minimalist",
+        "switch.en": "英語に切り替える",
+        "switch.zh": "簡体字中国語に切り替える",
+        "switch.zh-Hant": "繁体字中国語に切り替える",
+        "switch.ja": "日本語に切り替える",
+        "icon.Maps": "マップ",
+        "icon.Photos": "写真",
+        "icon.Reminders": "リマインダー",
+        "icon.Files": "ファイル",
+        "icon.Messages": "メッセージ",
+        "guide.icons": "アプリアイコンを変更する",
+        "guide.widgets": "ウィジェットを追加してデザインを選ぶ",
+        "guide.launch": "ウィジェットからアプリを開く",
+        "guide.wallpaper": "壁紙を自動で変更する",
+        "guide.todo": "ToDo 壁紙を自動で更新する",
         "new.guides": "使い方",
         "new.download": "App Store でダウンロード",
         "page.landing.title": "Minimalist · ホーム画面をシンプルに",
@@ -478,20 +657,46 @@
 };
   for (const lang of supported) Object.assign(translations[lang], home[lang]);
 
+  const guides = {
+    "guide.icons": {"en": "customicon_en.html", "zh": "customicon_cn.html", "zh-Hant": "customicon_tw.html", "ja": "customicon_jp.html"},
+    "guide.widgets": {"en": "how_to_add_widgets.html", "zh": "add_widgets_cn.html", "zh-Hant": "add_widgets_tw.html", "ja": "add_widgets_jp.html"},
+    "guide.launch": {"en": "widget_tap_open_app_en.html", "zh": "widget_tap_open_app_cn.html", "zh-Hant": "widget_tap_open_app_tw.html", "ja": "widget_tap_open_app_jp.html"},
+    "guide.wallpaper": {"en": "configure_wallpaper_shortcuts_en.html", "zh": "configure_wallpaper_shortcuts_cn.html", "zh-Hant": "configure_wallpaper_shortcuts_tw.html", "ja": "configure_wallpaper_shortcuts_jp.html"},
+    "guide.todo": {"en": "todo_wallpaper_en.html", "zh": "todo_wallpaper_cn.html", "zh-Hant": "todo_wallpaper_tw.html", "ja": "todo_wallpaper_jp.html"},
+  };
+  const filename = location.pathname.split("/").pop();
+  const guide = Object.values(guides).find(pages => Object.values(pages).includes(filename));
+  const params = new URLSearchParams(location.search);
+  const languageFor = (tag) => {
+    if (!tag) return;
+    try {
+      const locale = new Intl.Locale(tag.replace(/_/g, "-"));
+      if (locale.language === "zh") {
+        return locale.maximize().script === "Hant" ? "zh-Hant" : "zh";
+      }
+      if (supported.includes(locale.language)) return locale.language;
+    } catch { /* Ignore malformed language tags. */ }
+  };
+
   const getPreferredLanguage = () => {
-    const saved = localStorage.getItem("minimalist-lang");
-    if (supported.includes(saved)) {
-      return saved;
+    // A direct link from the app already identifies the language of the article.
+    if (guide) return supported.find(lang => guide[lang] === filename);
+    const requested = languageFor(params.get("lang"));
+    if (requested) return requested;
+    try {
+      const saved = localStorage.getItem("minimalist-lang");
+      if (supported.includes(saved)) return saved;
+    } catch { /* Private browsing can disable storage. */ }
+    for (const code of navigator.languages || [navigator.language]) {
+      const language = languageFor(code);
+      if (language) return language;
     }
-    const navigatorLang = navigator.language || "en";
-    if (navigatorLang.startsWith("zh")) return "zh";
-    if (navigatorLang.startsWith("ja")) return "ja";
     return "en";
   };
 
   const applyTranslations = (lang) => {
     const dictionary = translations[lang] || translations.en;
-    document.documentElement.lang = lang;
+    document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
 
     const pageKey = document.body?.dataset?.page;
     if (pageKey && dictionary[`page.${pageKey}.title`]) {
@@ -505,7 +710,7 @@
       );
     }
 
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
+    document.querySelectorAll("[data-i18n]:not([data-i18n-attr])").forEach((el) => {
       const key = el.getAttribute("data-i18n");
       if (dictionary[key]) {
         el.textContent = dictionary[key];
@@ -527,34 +732,43 @@
       }
     });
 
-    document.querySelectorAll(".language-option").forEach((btn) => {
-      btn.classList.toggle("is-active", btn.dataset.lang === lang);
+    document.querySelectorAll(".language-option").forEach(btn => {
+      const active = btn.dataset.lang === lang;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", String(active));
+      btn.setAttribute("aria-label", dictionary["switch." + btn.dataset.lang]);
     });
-
-    document.querySelectorAll("[data-lang]").forEach((item) => {
-      if (!item.classList.contains("tutorial-item")) return;
-      item.classList.toggle("is-hidden", item.dataset.lang !== lang);
+    document.querySelectorAll(".tutorial-item").forEach(item => {
+      item.href = guides[item.dataset.i18n][lang];
+    });
+    document.querySelectorAll('a[href]:not([href^="#"])').forEach(link => {
+      const url = new URL(link.href);
+      if (url.origin !== location.origin ||
+          !["/", "/index.html", "/terms.html", "/privacy.html"].includes(url.pathname)) return;
+      url.searchParams.set("lang", lang);
+      link.href = url.href;
     });
   };
 
   const setLanguage = (lang) => {
     if (!supported.includes(lang)) return;
-    localStorage.setItem("minimalist-lang", lang);
+    try { localStorage.setItem("minimalist-lang", lang); } catch {}
+    if (guide && guide[lang] !== filename) {
+      location.assign(guide[lang] + location.hash);
+      return;
+    }
+    if (!guide) {
+      const url = new URL(location.href);
+      url.searchParams.set("lang", lang);
+      history.replaceState(null, "", url);
+    }
     applyTranslations(lang);
   };
 
   document.addEventListener("DOMContentLoaded", () => {
-    const initialLang = getPreferredLanguage();
-    applyTranslations(initialLang);
-
-    document.querySelectorAll(".language-option").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        setLanguage(btn.dataset.lang);
-      });
-      btn.setAttribute(
-        "aria-label",
-        `Switch language to ${languageLabels[btn.dataset.lang] || btn.dataset.lang}`
-      );
+    applyTranslations(getPreferredLanguage());
+    document.querySelectorAll(".language-option").forEach(btn => {
+      btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
     });
   });
 })();
