@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23f65329%22/%3E%3C/svg%3E"
+    />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://rtquickidea.oss-cn-beijing.aliyuncs.com; media-src https://rtquickidea.oss-cn-beijing.aliyuncs.com; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>极简桌面 · 壁纸工作室</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <svg
+          viewBox="0 0 44 44"
+          width="39"
+          height="39"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+        >
+          <circle cx="22" cy="22" r="19" />
+          <ellipse
+            cx="22"
+            cy="22"
+            rx="12"
+            ry="19"
+            transform="rotate(36 22 22)"
+          />
+          <ellipse
+            cx="22"
+            cy="22"
+            rx="5"
+            ry="19"
+            transform="rotate(36 22 22)"
+          />
+        </svg>
+        <div>极简桌面<small>MINIMALIST</small></div>
+      </div>
+      <nav id="nav"></nav>
+      <div class="foot">
+        <i></i>
+        <div>云端工作室<small>阿里云 OSS · 北京</small></div>
+      </div>
+    </aside>
+    <header>
+      <div class="crumb">
+        壁纸管理 <b> / </b><strong id="crumb">壁纸库</strong>
+      </div>
+      <div class="grow"></div>
+      <span id="status"></span
+      ><button id="undo" title="撤销上一步" aria-label="撤销上一步"></button
+      ><button id="check" class="solid">发布更改</button>
+    </header>
+    <main>
+      <section class="content">
+        <div class="lead">
+          <h1 id="heading"></h1>
+          <span id="count"></span>
+          <div class="grow"></div>
+          <button class="accent" id="upload">上传壁纸</button>
+        </div>
+        <div id="schedule"></div>
+        <div class="bar">
+          <label class="search"
+            ><span id="glass"></span
+            ><input
+              type="search"
+              placeholder="搜索壁纸名称或 ID"
+              id="search"
+              aria-label="搜索壁纸"
+          /></label>
+          <select id="topic" aria-label="分类"></select>
+          <select id="access" aria-label="权限">
+            <option value="">全部权限</option>
+            <option value="paid">会员专享</option>
+            <option value="free">免费</option>
+          </select>
+          <div class="modes">
+            <button id="tiles" title="网格" aria-label="网格"></button
+            ><button id="rows" title="列表" aria-label="列表"></button>
+          </div>
+        </div>
+        <div class="hint" id="hint"></div>
+        <div id="cards"></div>
+      </section>
+      <section id="inspector" aria-label="作品详情"></section>
+    </main>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

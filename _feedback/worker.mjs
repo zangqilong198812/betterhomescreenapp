@@ -1,3 +1,4 @@
+import {studio} from './wallpapers.mjs';
 const uuid = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
 const headers = {
   'Cache-Control': 'no-store',
@@ -15,6 +16,13 @@ async function authorized(request, env) {
 async function handle(request, env) {
   const {pathname, searchParams} = new URL(request.url);
   const method = request.method;
+  if (pathname.startsWith('/admin/api/')) {
+    if (!(await authorized(request, env))) {
+      const key = 'auth:' + (request.headers.get('CF-Connecting-IP') || 'local');
+      return reply((await env.LIMIT.limit({key})).success ? 401 : 429);
+    }
+    return studio(request, env, reply);
+  }
   if ((method === 'GET' || method === 'HEAD') && pathname !== '/admin/feedback') {
     const url = new URL(request.url);
     if (pathname === '/admin') return Response.redirect(url.origin + '/admin/',302);
@@ -22,8 +30,8 @@ async function handle(request, env) {
     const asset = await env.ASSETS.fetch(new Request(url,request));
     const result = new Response(asset.body,asset);
     result.headers.set('X-Content-Type-Options','nosniff');
-    result.headers.set('X-Frame-Options','DENY');
-    if (pathname.startsWith('/admin/')) result.headers.set('Cache-Control','no-store');
+    result.headers.set('X-Frame-Options',pathname === '/admin/wallpapers/index.html' ? 'SAMEORIGIN' : 'DENY');
+    if (pathname.startsWith('/admin/') && !pathname.includes('/core-')) result.headers.set('Cache-Control','no-store');
     return result;
   }
   const submit = pathname === '/feedback' && method === 'POST';

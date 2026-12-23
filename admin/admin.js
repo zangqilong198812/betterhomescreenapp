@@ -45,6 +45,11 @@ async function load(append = false) {
     $('form').hidden = true;
     $('input').value = '';
     $('section').hidden = $('#out').hidden = false;
+    if ($('#tabs').hidden) {
+      $('#tabs').hidden=false;
+      $('h2').textContent='反馈收件箱';
+      switchTab();
+    }
     if (!append) list.replaceChildren();
     page.items.forEach(item => list.append(card(item)));
     before = page.items.at(-1)?.seq;
@@ -62,3 +67,21 @@ $('form').onsubmit = event => {
 $('#out').onclick = () => location.reload();
 $('#refresh').onclick = $('select').onchange = () => load();
 $('#more').onclick = () => load(true);
+const frame = $('#studio');
+function switchTab() {
+  if ($('#tabs').hidden) return;
+  const active = location.hash === '#wallpapers';
+  document.body.classList.toggle('editing',active);
+  $('#papers').classList.toggle('is-active',active);
+  $('#inbox').classList.toggle('is-active',!active);
+  frame.hidden = !active;
+  if (active && !frame.src) frame.src = '/admin/wallpapers/index.html';
+  if (!active && frame.src) frame.contentWindow.postMessage('pause',location.origin);
+}
+$('#papers').onclick = () => location.hash='wallpapers';
+$('#inbox').onclick = () => location.hash='feedback';
+window.onhashchange = switchTab;
+window.addEventListener('message',event=>{
+  if(event.origin===location.origin && event.source===frame.contentWindow && event.data==='studio-ready')
+    frame.contentWindow.postMessage({token},location.origin);
+});

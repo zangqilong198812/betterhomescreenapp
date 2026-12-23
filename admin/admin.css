@@ -9,3 +9,10 @@ small{color:#666}
 article button{color:#a43516;white-space:nowrap}
 form{max-width:400px}
 [hidden]{display:none!important}
+body.editing{width:100%;max-width:none;overflow:hidden}
+body.editing main{display:none}
+body:has(#tabs:not([hidden])) header{height:56px;background:white;padding:0 24px;border-bottom:1px solid #e7e7e2;gap:8px}
+#studio{display:block;width:100%;height:calc(100dvh - 56px);border:0}
+#tabs button{height:56px;border-bottom:2px solid transparent}
+#tabs .is-active{border-color:#f65329}
+@media(max-width:620px){body:has(#tabs:not([hidden])) header{padding:0 12px}#tabs{gap:6px}#tabs:not([hidden])~button{font-size:12px}header:has(#tabs:not([hidden])) .brand{font-size:17px}}
